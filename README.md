@@ -1,2 +1,2 @@
-# LigaJachalleraV3
-App/web sobre la liga jachallera y sus resultados
+# liga-jachallera
+web de liga oficial jachallera
