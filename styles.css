@@ -1249,3 +1249,91 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+/* CORRECCIÓN GENERAL DE INICIO EN MÓVILES */
+@media (max-width: 600px) {
+
+    .inicio-principal {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 20px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .inicio-principal > * {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+
+    /* CONTENEDOR DE FINALES */
+    .semifinales-inicio {
+        width: 100% !important;
+        box-sizing: border-box;
+        margin: 10px 0;
+    }
+
+    /* UNA TARJETA POR CATEGORÍA */
+    .lista-cruces-semi {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .categoria-semi {
+        display: block;
+        width: 100%;
+        margin: 15px 0 8px;
+    }
+
+    .cruce-semi {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    .cruce-semi h4 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+        text-align: center;
+    }
+
+    .cruce-semi h4 img.escudo-semi {
+        width: 20px !important;
+        height: 20px !important;
+        max-width: 20px !important;
+        max-height: 20px !important;
+        object-fit: contain !important;
+        flex-shrink: 0;
+    }
+
+    .partido-semi {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .partido-semi strong {
+        white-space: nowrap;
+    }
+
+    .partido-semi small {
+        font-size: 10px;
+        text-align: right;
+    }
+
+    /* ENCUENTROS ANTERIORES */
+    .inicio-principal > *:not(.semifinales-inicio) {
+        margin-top: 10px;
+    }
+}
